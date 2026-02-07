@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_图层_1" data-name="图层 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 252">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+      }
+    </style>
+  </defs>
+  <path class="cls-1" d="M180,54h-108c-9.93,0-18,8.07-18,18v36h144v-36c0-9.93-8.07-18-18-18Z"/>
+  <path d="M180,18h-108c-29.78,0-54,24.22-54,54v162h36v-90h144v90h36V72c0-29.78-24.22-54-54-54ZM54,108v-36c0-9.93,8.07-18,18-18h108c9.93,0,18,8.07,18,18v36H54Z"/>
+</svg>

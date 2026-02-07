@@ -1,0 +1,72 @@
+StartFontMetrics 2.0
+Comment UniqueID 3
+FullName MasterDesign Regular
+FontName MasterDesign-Regular
+FamilyName MasterDesign Sans
+Weight Regular
+Version Version 1.000
+IsFixedPitch false
+ItalicAngle 0
+FontBBox 12 0 775 700
+Ascender 750
+Descender -250
+XHeight 500
+CapHeight 700
+UnderlinePosition -125
+UnderlineThickness 50
+EncodingScheme AdobeStandardEncoding
+StartCharMetrics 52
+C 65 ; WX 848 ; N A ; B 74 0 774 700 ;
+C 66 ; WX 846 ; N B ; B 73 0 773 700 ;
+C 67 ; WX 790 ; N C ; B 71 0 771 700 ;
+C 68 ; WX 846 ; N D ; B 73 0 773 700 ;
+C 69 ; WX 795 ; N E ; B 75 0 775 700 ;
+C 70 ; WX 775 ; N F ; B 75 0 775 700 ;
+C 71 ; WX 824 ; N G ; B 71 0 771 700 ;
+C 72 ; WX 850 ; N H ; B 75 0 775 700 ;
+C 73 ; WX 267 ; N I ; B 75 0 192 700 ;
+C 74 ; WX 785 ; N J ; B 12 0 712 700 ;
+C 75 ; WX 816 ; N K ; B 75 0 772 700 ;
+C 76 ; WX 775 ; N L ; B 75 0 775 700 ;
+C 77 ; WX 850 ; N M ; B 75 0 775 700 ;
+C 78 ; WX 850 ; N N ; B 75 0 775 700 ;
+C 79 ; WX 826 ; N O ; B 63 0 763 700 ;
+C 80 ; WX 796 ; N P ; B 75 0 775 700 ;
+C 81 ; WX 831 ; N Q ; B 65 0 766 700 ;
+C 82 ; WX 836 ; N R ; B 75 0 775 699 ;
+C 83 ; WX 802 ; N S ; B 51 0 751 700 ;
+C 84 ; WX 736 ; N T ; B 18 0 718 700 ;
+C 85 ; WX 846 ; N U ; B 73 0 773 700 ;
+C 86 ; WX 761 ; N V ; B 32 0 729 700 ;
+C 87 ; WX 802 ; N W ; B 56 0 746 700 ;
+C 88 ; WX 794 ; N X ; B 47 0 747 700 ;
+C 89 ; WX 739 ; N Y ; B 21 0 718 700 ;
+C 90 ; WX 792 ; N Z ; B 46 0 746 700 ;
+C 97 ; WX 848 ; N a ; B 74 0 774 700 ;
+C 98 ; WX 846 ; N b ; B 73 0 773 700 ;
+C 99 ; WX 790 ; N c ; B 71 0 771 700 ;
+C 100 ; WX 846 ; N d ; B 73 0 773 700 ;
+C 101 ; WX 795 ; N e ; B 75 0 775 700 ;
+C 102 ; WX 775 ; N f ; B 75 0 775 700 ;
+C 103 ; WX 824 ; N g ; B 71 0 771 700 ;
+C 104 ; WX 850 ; N h ; B 75 0 775 700 ;
+C 105 ; WX 267 ; N i ; B 75 0 192 700 ;
+C 106 ; WX 785 ; N j ; B 12 0 712 700 ;
+C 107 ; WX 816 ; N k ; B 75 0 772 700 ;
+C 108 ; WX 775 ; N l ; B 75 0 775 700 ;
+C 109 ; WX 850 ; N m ; B 75 0 775 700 ;
+C 110 ; WX 850 ; N n ; B 75 0 775 700 ;
+C 111 ; WX 826 ; N o ; B 63 0 763 700 ;
+C 112 ; WX 796 ; N p ; B 75 0 775 700 ;
+C 113 ; WX 831 ; N q ; B 65 0 766 700 ;
+C 114 ; WX 836 ; N r ; B 75 0 775 699 ;
+C 115 ; WX 802 ; N s ; B 51 0 751 700 ;
+C 116 ; WX 736 ; N t ; B 18 0 718 700 ;
+C 117 ; WX 846 ; N u ; B 73 0 773 700 ;
+C 118 ; WX 761 ; N v ; B 32 0 729 700 ;
+C 119 ; WX 802 ; N w ; B 56 0 746 700 ;
+C 120 ; WX 794 ; N x ; B 47 0 747 700 ;
+C 121 ; WX 739 ; N y ; B 21 0 718 700 ;
+C 122 ; WX 792 ; N z ; B 46 0 746 700 ;
+EndCharMetrics
+EndFontMetrics
